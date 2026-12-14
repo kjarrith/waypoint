@@ -25,7 +25,7 @@ Where there's a real fork, offer to draw two or three genuinely different option
 
 ## 1. Start
 
-Get a short working name (lowercase, hyphenated, like `onboarding-redesign`) and claim the project ID and folder as `conventions.md` describes. Read any existing material the user points to, or that is obviously relevant.
+Get a short working name (lowercase, hyphenated, like `onboarding-redesign`) and claim the project ID and folder as `conventions.md` describes. Read any existing material the user points to, or that is obviously relevant. If other people will work from the documents, ask where to publish them and record it in the header, as `conventions.md` describes.
 
 ## 2. Braindump
 
@@ -53,6 +53,7 @@ Resolve the unknowns and tensions in about five questions at most. An unknown th
 
 Status: Draft
 ID: {NNN} · Started: {YYYY-MM-DD}
+Shared: {where each document is published; omit the line if nowhere}
 
 ## Desired outcome
 {One sentence: what is true when this is done.}
