@@ -25,7 +25,7 @@ Where there's a real fork, offer to draw two or three genuinely different option
 
 ## 1. Start
 
-Get a short working name (lowercase, hyphenated, like `onboarding-redesign`) and claim the project ID and folder as `conventions.md` describes. Read any existing material the user points to, or that is obviously relevant. If other people will work from the documents, ask where to publish them and record it in the header, as `conventions.md` describes.
+Get a short working name (lowercase, hyphenated, like `onboarding-redesign`) and claim the project ID and folder as `conventions.md` describes. Read any existing material the user points to, or that is obviously relevant.
 
 ## 2. Braindump
 
@@ -45,6 +45,8 @@ This usually takes three to eight exchanges. When the core is out, give the whol
 ## 3. Clarify
 
 Resolve the unknowns and tensions in about five questions at most. An unknown that doesn't block the next phase can stay open: record it under Open questions in `intent.md`. Where research could inform an answer (the web, files, earlier decisions), do it first and lead with what you found. Where a choice is easier to see than to describe, offer to sketch the options. Pure judgment calls are just asked.
+
+Last, and only if other people are likely to work on the project, ask whether its documents should also be published where they read, such as a Linear project. It's optional: record a yes in the header as `conventions.md` describes, and otherwise leave the line out.
 
 ## 4. Write intent.md
 

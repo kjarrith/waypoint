@@ -59,7 +59,7 @@ The index holds only what can't be read elsewhere. It has no status column: a pr
 
 ## Sharing with a team
 
-The local documents are the authority, with one exception below. A project can also publish them where a team reads, such as a Linear project, a Notion page or a GitHub issue, so that teammates and their agents can reach them. To change a published document, edit the local file and publish it again.
+Sharing is optional, and off unless the user asks for it. The local documents are the authority, with one exception below. A project that other people work on can also publish them where the team reads, such as a Linear project, a Notion page or a GitHub issue, so that teammates and their agents can reach them. To change a published document, edit the local file and publish it again.
 
 - Where each document goes is recorded in `intent.md`'s header, for example `Shared: Linear project "Onboarding redesign" (intent → description; gap, plan → documents; steps → tickets)`. The line is the user's standing agreement to publish there. A document it doesn't name isn't published, and without the line nothing is. Add each copy's link to the line once it exists.
 - Publish a document when it is approved (`gap.md` once the user gives their go at the end of its briefing), and again in the same turn as any later revision. Open the copy with one line saying which waypoint it came from and the date, and replace local links with ones the team can open.
