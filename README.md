@@ -52,7 +52,7 @@ waypoints/
       reflection.md
 ```
 
-Each project folder is a waypoint. In a git repo, it's generally worth keeping `waypoints/` under version control. The full rules are in [`conventions.md`](conventions.md).
+Each project folder is a waypoint. In a git repo, it's generally worth keeping `waypoints/` under version control. A project can also publish its documents where a team reads, such as a Linear project or a Notion page, while the local files stay the authority. The full rules are in [`conventions.md`](conventions.md).
 
 ## Develop
 

@@ -46,6 +46,8 @@ This usually takes three to eight exchanges. When the core is out, give the whol
 
 Resolve the unknowns and tensions in about five questions at most. An unknown that doesn't block the next phase can stay open: record it under Open questions in `intent.md`. Where research could inform an answer (the web, files, earlier decisions), do it first and lead with what you found. Where a choice is easier to see than to describe, offer to sketch the options. Pure judgment calls are just asked.
 
+Last, and only if other people are likely to work on the project, ask whether its documents should also be published where they read, such as a Linear project. It's optional: record a yes in the header as `conventions.md` describes, and otherwise leave the line out.
+
 ## 4. Write intent.md
 
 ```markdown
@@ -53,6 +55,7 @@ Resolve the unknowns and tensions in about five questions at most. An unknown th
 
 Status: Draft
 ID: {NNN} · Started: {YYYY-MM-DD}
+Shared: {where each document is published; omit the line if nowhere}
 
 ## Desired outcome
 {One sentence: what is true when this is done.}
